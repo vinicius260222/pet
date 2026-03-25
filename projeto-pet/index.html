@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pets Estética & Pet School</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Baloo+2:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="hero-title">Pets Estética & Pet School</div>
+
+  <div class="hero-container">
+
+    <div class="hero-text">
+      <h1>Seu profissional em tosa tesoura</h1>
+      <p>Banho, tosa e estética profissional / Cursos completos para você entrar no mercado pet e começar a ganhar dinheiro.</p>
+
+      <div class="badges">
+        <span>🐾 Atendimento profissional</span>
+        <span>🎓 Cursos práticos</span>
+        <span>⭐ +100 clientes satisfeitos</span>
+      </div>
+
+      <div class="hero-buttons">
+        <a class="btn" href="https://wa.me/5543996838376?text=Olá%2C%20vim%20pelo%20site">Falar no WhatsApp</a>
+        <a class="btn-outline" href="#cursos">Ver cursos</a>
+      </div>
+
+      <small class="microcopy">Sem compromisso • Resposta rápida</small>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d">
+    </div>
+
+  </div>
+</header>
+
+<section id="servicos" class="reveal">
+  <h2>Serviços para seu pet</h2>
+  <div class="grid">
+    
+    <div class="card" onclick="abrirAgendamento('Banho')">
+      <h3>🛁 Banho</h3>
+    </div>
+
+    <div class="card" onclick="abrirAgendamento('Tosa')">
+      <h3>✂️ Tosa</h3>
+    </div>
+
+    <div class="card" onclick="abrirAgendamento('Hidratação')">
+      <h3>💧 Hidratação</h3>
+    </div>
+
+  </div>
+</section>
+
+<section class="diferenciais reveal">
+  <h2>Por que escolher a gente?</h2>
+  <div class="grid">
+    <div class="card"><h3>🐾 Cuidado real</h3><p>Tratamos como família</p></div>
+    <div class="card"><h3>🎓 Prática de verdade</h3><p>Você aprende fazendo</p></div>
+    <div class="card"><h3>💰 Mercado forte</h3><p>Alta demanda na área pet</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>O que nossos clientes dizem</h2>
+  <div class="feedback">
+    <div class="feedback-card"><strong>Ana⭐⭐⭐⭐⭐</strong><p>Meu pet saiu lindo!</p></div>
+    <div class="feedback-card"><strong>Lucas⭐⭐⭐⭐⭐</strong><p>Atendimento incrível.</p></div>
+    <div class="feedback-card"><strong>Carla⭐⭐⭐⭐⭐</strong><p>Melhor da cidade!</p></div>
+  </div>
+</section>
+
+<section id="cursos" class="cursos reveal">
+  <h2>Viva do que você ama: trabalhe com pets!</h2>
+
+  <div class="cursos-cards">
+
+    <div class="curso" onclick="abrirModalCurso()">
+      <h3>✂️ Esteticista Pet</h3>
+      <p>Formação completa</p>
+    </div>
+
+    <div class="curso" onclick="abrirModalCurso()">
+      <h3>🛁 Banho e Tosa</h3>
+      <p>Do básico ao avançado</p>
+    </div>
+
+  </div>
+
+  <a class="btn" style="margin-top:40px;display:inline-block;" href="#">
+    Quero começar minha formação
+  </a>
+
+  <p class="prova">+ de 100 alunos formados</p>
+</section>
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="fecharModal()">X</span>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<div id="agendamentoModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="fecharAgendamento()">X</span>
+
+    <h2>Agendar Serviço</h2>
+
+    <form id="formAgendamento">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <input type="text" id="pet" placeholder="Nome do pet" required>
+
+      <input type="text" id="servico" readonly>
+
+      <input type="date" id="data" required>
+
+      <select id="hora" required>
+        <option value="">Selecione o horário</option>
+      </select>
+
+      <textarea id="obs" placeholder="Observações (opcional)"></textarea>
+
+      <button class="btn">Confirmar agendamento</button>
+    </form>
+  </div>
+</div>
+
+<footer> Pets Estética & Pet School </footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
